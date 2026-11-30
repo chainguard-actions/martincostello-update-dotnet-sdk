@@ -4,8 +4,13 @@
   "version": "v6.1.2",
   "commit_sha": "46a749340f1074b411229cc31dde7a3678d70b23",
   "url": "https://github.com/martincostello/update-dotnet-sdk",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/martincostello/update-dotnet-sdk/v6.1.2/sha256-2ddae5da6fe47d19858629e031adc4bdd6a8717d49401995d85925cd666459bc.tar.gz",
+    "sha256": "2ddae5da6fe47d19858629e031adc4bdd6a8717d49401995d85925cd666459bc",
+    "size_bytes": 1707059
+  }
 }
